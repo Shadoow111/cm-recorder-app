@@ -394,4 +394,12 @@
         <item quantity="one">%d पेज उपलब्ध है।</item>
         <item quantity="other">%d पेज उपलब्ध हैं।</item>
     </plurals>
+    <string name="update_title">संस्करण %1$s उपलब्ध है</string>
+    <string name="update_download">डाउनलोड करें (%1$s MB)</string>
+    <string name="update_install">इंस्टॉल करें</string>
+    <string name="update_loading">डाउनलोड हो रहा है…</string>
+    <string name="update_check">अपडेट जाँचें</string>
+    <string name="update_none">ऐप अप टू डेट है।</string>
+    <string name="update_failed">अपडेट पूरा नहीं हुआ। बाद में फिर कोशिश करो।</string>
+    <string name="update_allow">CM recorder को ऐप इंस्टॉल करने की अनुमति दो, फिर वापस आओ।</string>
 </resources>

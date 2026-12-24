@@ -395,4 +395,12 @@
         <item quantity="one">%d page accessible.</item>
         <item quantity="other">%d pages accessible.</item>
     </plurals>
+    <string name="update_title">Version %1$s is available</string>
+    <string name="update_download">Download (%1$s MB)</string>
+    <string name="update_install">Install</string>
+    <string name="update_loading">Downloading…</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_none">The app is up to date.</string>
+    <string name="update_failed">The update did not work. Try again later.</string>
+    <string name="update_allow">Allow CM recorder to install apps, then come back.</string>
 </resources>

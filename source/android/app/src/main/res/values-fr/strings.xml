@@ -409,4 +409,12 @@
         <item quantity="one">%d page accessible.</item>
         <item quantity="other">%d pages accessibles.</item>
     </plurals>
+    <string name="update_title">Version %1$s disponible</string>
+    <string name="update_download">Télécharger (%1$s Mo)</string>
+    <string name="update_install">Installer</string>
+    <string name="update_loading">Téléchargement…</string>
+    <string name="update_check">Rechercher une mise à jour</string>
+    <string name="update_none">L’appli est à jour.</string>
+    <string name="update_failed">La mise à jour n’a pas abouti. Réessaie plus tard.</string>
+    <string name="update_allow">Autorise CM recorder à installer des applis, puis reviens.</string>
 </resources>

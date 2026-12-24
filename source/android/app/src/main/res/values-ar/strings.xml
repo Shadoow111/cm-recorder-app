@@ -414,4 +414,12 @@
         <item quantity="many">%d صفحة متاحة.</item>
         <item quantity="other">%d صفحة متاحة.</item>
     </plurals>
+    <string name="update_title">الإصدار %1$s متاح</string>
+    <string name="update_download">تنزيل (%1$s م.ب)</string>
+    <string name="update_install">تثبيت</string>
+    <string name="update_loading">جارٍ التنزيل…</string>
+    <string name="update_check">البحث عن تحديث</string>
+    <string name="update_none">التطبيق محدَّث.</string>
+    <string name="update_failed">لم يكتمل التحديث. حاول لاحقاً.</string>
+    <string name="update_allow">اسمح لـ CM recorder بتثبيت التطبيقات، ثم عُد.</string>
 </resources>

@@ -14,6 +14,8 @@ android {
         targetSdk = 35
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
         versionName = "2.0.${System.getenv("GITHUB_RUN_NUMBER") ?: "0"}"
+        // page où chercher les nouvelles versions ; remplacée par une adresse locale dans l'essai de mise à jour
+        buildConfigField("String", "UPDATE", "\"${System.getenv("CM_MAJ") ?: "https://shadoow111.github.io/cm-recorder-app"}\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

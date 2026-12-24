@@ -389,4 +389,12 @@
     <plurals name="notion_pages">
         <item quantity="other">可访问 %d 个页面。</item>
     </plurals>
+    <string name="update_title">版本 %1$s 可用</string>
+    <string name="update_download">下载（%1$s MB）</string>
+    <string name="update_install">安装</string>
+    <string name="update_loading">正在下载…</string>
+    <string name="update_check">检查更新</string>
+    <string name="update_none">应用已是最新版本。</string>
+    <string name="update_failed">更新未完成，请稍后再试。</string>
+    <string name="update_allow">请允许 CM recorder 安装应用，然后返回。</string>
 </resources>

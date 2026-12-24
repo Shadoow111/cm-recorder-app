@@ -389,4 +389,12 @@
     <plurals name="notion_pages">
         <item quantity="other">%d halaman dapat diakses.</item>
     </plurals>
+    <string name="update_title">Versi %1$s tersedia</string>
+    <string name="update_download">Unduh (%1$s MB)</string>
+    <string name="update_install">Pasang</string>
+    <string name="update_loading">Mengunduh…</string>
+    <string name="update_check">Periksa pembaruan</string>
+    <string name="update_none">Aplikasi sudah versi terbaru.</string>
+    <string name="update_failed">Pembaruan gagal. Coba lagi nanti.</string>
+    <string name="update_allow">Izinkan CM recorder memasang aplikasi, lalu kembali.</string>
 </resources>

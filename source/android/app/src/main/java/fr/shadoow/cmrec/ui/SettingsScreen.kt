@@ -68,6 +68,12 @@ fun SettingsScreen(act: MainActivity) {
         LangChoice(act)
         Heading(stringResource(R.string.about))
         Info(stringResource(R.string.about_text, BuildConfig.VERSION_NAME))
+        val update by Update.state.collectAsStateWithLifecycle(); val live by RecState.live.collectAsStateWithLifecycle()
+        if (update.phase in UPDATE_SHOWN) { if (live == null) UpdateCard(act, update) } else {
+            WideButton(stringResource(R.string.update_check), update.phase != Update.Phase.SEARCH) { Update.check(act, false) }
+            if (update.phase == Update.Phase.CURRENT) Info(stringResource(R.string.update_none))
+            if (update.phase == Update.Phase.FAILED) Info(stringResource(R.string.update_failed))
+        }
     }
 }
 

@@ -24,6 +24,8 @@ Il faut Android 10 ou plus récent.
 2. Accepte l'installation depuis cette source si Android le demande.
 3. Suis les 5 étapes de l'accueil. Seul le micro est obligatoire, le reste peut attendre.
 
+L'appli cherche ensuite elle-même les nouvelles versions et propose de les installer, sauf pendant un enregistrement.
+
 Sur beaucoup de téléphones, il faut aussi désactiver l'optimisation de la batterie. L'appli affiche le
 réglage à changer pour ta marque.
 
@@ -103,3 +105,12 @@ fournisseur d'IA, implémente l'interface `AiProvider` (`Ai.kt`).
 
 Composants inclus : KaTeX et markdown-it (MIT), polices Libertinus Serif et JetBrains Mono (OFL). Leurs licences
 sont dans `android/app/src/main/assets/pdf/licences`.
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md) : tu peux utiliser CM recorder pour toi, le partager et le modifier gratuitement, à deux conditions.
+
+- **Aucun usage commercial** : ni vente, ni publicité, ni intégration dans un produit ou un service payant.
+- **Toujours me créditer** : garde le fichier de licence et la mention « CM recorder, créé par Shadoow111 » avec un lien vers https://github.com/Shadoow111/cm-recorder-app, même dans une version modifiée.
+
+Les composants d'autres auteurs gardent leur propre licence, indiquée dans le même fichier. Pour un autre usage, demande-moi d'abord.

@@ -1,0 +1,9 @@
+{
+ "version": 19,
+ "nom": "2.0.19",
+ "octets": 7466052,
+ "sha256": "6afca980c541825c0f36bd5b7aa5124741649adc2e1c44cc3a81a9d335983b5d",
+ "nouveautes": [
+  "L’appli trouve et installe elle-même ses nouvelles versions"
+ ]
+}

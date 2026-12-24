@@ -55,6 +55,7 @@ class UiTest {
     private fun desc(t: String) = click(t, By.desc(t))
 
     @Test fun parcours() {
+        Endpoints.update = "http://127.0.0.1:9"        // aucune recherche de mise à jour pendant le parcours
         WorkManager.getInstance(ctx).cancelAllWork().result.get()
         listOf("sessions", "courses", "pdfs", "transcripts", "prompt", "subjects.json").forEach { File(ctx.filesDir, it).deleteRecursively() }
         listOf("cmrec", "secrets").forEach { ctx.getSharedPreferences(it, 0).edit().clear().commit() }

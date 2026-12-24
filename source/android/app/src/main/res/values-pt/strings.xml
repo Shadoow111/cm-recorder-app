@@ -399,4 +399,12 @@
         <item quantity="many">%d de páginas acessíveis.</item>
         <item quantity="other">%d páginas acessíveis.</item>
     </plurals>
+    <string name="update_title">Versão %1$s disponível</string>
+    <string name="update_download">Baixar (%1$s MB)</string>
+    <string name="update_install">Instalar</string>
+    <string name="update_loading">Baixando…</string>
+    <string name="update_check">Procurar atualizações</string>
+    <string name="update_none">O app está atualizado.</string>
+    <string name="update_failed">A atualização não foi concluída. Tente mais tarde.</string>
+    <string name="update_allow">Permita que o CM recorder instale apps e volte.</string>
 </resources>

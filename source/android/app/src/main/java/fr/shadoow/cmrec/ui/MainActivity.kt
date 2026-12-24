@@ -137,6 +137,7 @@ class MainActivity : ComponentActivity() {
         themeState.value = Prefs(this).theme
         // tout ce qui doit avancer repart (réseau revenu, appli relancée...)
         Processing.resync(this, RecState.live.value?.sid)
+        fr.shadoow.cmrec.Update.resume(this)
     }
 
     private fun handle(i: Intent?) {

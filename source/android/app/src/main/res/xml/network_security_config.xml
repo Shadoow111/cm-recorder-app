@@ -7,5 +7,6 @@
         <domain includeSubdomains="true">googleapis.com</domain>
         <domain includeSubdomains="true">notion.com</domain>
         <domain includeSubdomains="true">discord.com</domain>
+        <domain includeSubdomains="true">github.io</domain>
     </domain-config>
 </network-security-config>

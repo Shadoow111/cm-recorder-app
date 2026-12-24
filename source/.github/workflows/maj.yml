@@ -1,0 +1,49 @@
+name: Mise à jour depuis l'appli
+
+on:
+  push:
+    branches: [main, partageable]
+    paths: ["android/**", "ci/maj.sh", "ci/toucher.py", ".github/workflows/maj.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # une version s'installe par-dessus la précédente, depuis l'appli elle-même
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [29, 36]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - name: Place disque
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL && df -h /
+      - name: Accélération matérielle
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Deux versions de l'appli
+        env: { CM_TEST: "1", CM_MAJ: "http://10.0.2.2:8792" }
+        run: |
+          mkdir -p site
+          GITHUB_RUN_NUMBER=1 gradle -p android assembleRelease --no-daemon && cp android/app/build/outputs/apk/release/*.apk ancienne.apk
+          GITHUB_RUN_NUMBER=2 gradle -p android assembleRelease --no-daemon && cp android/app/build/outputs/apk/release/*.apk site/cm-recorder.apk
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          disk-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: timeout 420 ./ci/maj.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "maj-${{ matrix.api }}", path: resultats, retention-days: 7 }

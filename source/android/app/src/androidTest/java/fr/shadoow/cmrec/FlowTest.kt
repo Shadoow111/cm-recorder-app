@@ -41,6 +41,7 @@ class FlowTest {
     }
 
     @Before fun setUp() {
+        Endpoints.update = "http://127.0.0.1:9"
         wipe(); Providers.clearAside()
         ai = FakeGemini(course); openai = FakeOpenAi(course); claude = FakeClaude(course); auth = FakeOpenAiAuth(openai); router = FakeOpenRouter(course); notion = FakeNotion(); discord = FakeDiscord()
         Endpoints.gemini = ai.web.url("/").toString().trimEnd('/')

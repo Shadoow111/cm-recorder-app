@@ -404,4 +404,12 @@
         <item quantity="many">Доступно %d страниц.</item>
         <item quantity="other">Доступно %d страницы.</item>
     </plurals>
+    <string name="update_title">Доступна версия %1$s</string>
+    <string name="update_download">Скачать (%1$s МБ)</string>
+    <string name="update_install">Установить</string>
+    <string name="update_loading">Загрузка…</string>
+    <string name="update_check">Проверить обновления</string>
+    <string name="update_none">Установлена последняя версия.</string>
+    <string name="update_failed">Не удалось обновить. Попробуй позже.</string>
+    <string name="update_allow">Разреши CM recorder устанавливать приложения и вернись.</string>
 </resources>

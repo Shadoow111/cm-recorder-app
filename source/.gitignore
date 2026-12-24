@@ -14,3 +14,4 @@ stockage/.env
 stockage/pdf/
 *.idsig
 .publication/
+.version.json

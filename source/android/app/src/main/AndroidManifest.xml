@@ -11,6 +11,8 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- mise à jour intégrée : proposer l'installation, toujours confirmée par Android -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <application
         android:name=".App"
@@ -59,6 +61,8 @@
             android:name="androidx.work.impl.foreground.SystemForegroundService"
             android:foregroundServiceType="dataSync"
             tools:node="merge" />
+
+        <receiver android:name=".InstallReceiver" android:exported="false" />
 
         <!-- aucune statistique envoyée par le composant web qui met en page les PDF -->
         <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true" />

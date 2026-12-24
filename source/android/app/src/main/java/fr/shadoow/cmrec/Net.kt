@@ -20,6 +20,7 @@ object Endpoints {
     @Volatile var claude = "https://api.anthropic.com"
     @Volatile var notion = "https://api.notion.com"
     @Volatile var discord = "https://discord.com/api/v10"
+    @Volatile var update = BuildConfig.UPDATE
 }
 
 /** Erreur destinée à l'utilisateur : le texte vient des ressources, donc traduisible. */

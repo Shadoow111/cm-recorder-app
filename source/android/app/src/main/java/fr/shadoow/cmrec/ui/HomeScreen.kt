@@ -51,6 +51,7 @@ fun HomeScreen(act: MainActivity) {
     val sessions by Sessions.all.collectAsStateWithLifecycle()
     val subjects by Subjects.all.collectAsStateWithLifecycle()
     val courses by Courses.all.collectAsStateWithLifecycle()
+    val update by Update.state.collectAsStateWithLifecycle()
     var archives by remember { mutableStateOf(false) }
     var menu by remember { mutableStateOf<Subject?>(null) }
     var deleting by remember { mutableStateOf<Subject?>(null) }
@@ -81,6 +82,7 @@ fun HomeScreen(act: MainActivity) {
                     }
                 }
             }
+            if (update.phase in UPDATE_SHOWN && live == null) item(span = { GridItemSpan(maxLineSpan) }) { UpdateCard(act, update) }
             if (noKey && subjects.isNotEmpty()) item(span = { GridItemSpan(maxLineSpan) }) {
                 Card(Modifier.fillMaxWidth().clickable { act.push(Screen.Key) }) {
                     Column(Modifier.padding(16.dp)) {
@@ -135,6 +137,23 @@ fun HomeScreen(act: MainActivity) {
         }, confirmButton = { TextButton(onClick = { menu = null }) { Text(stringResource(R.string.cancel)) } })
     }
     deleting?.let { DeleteSubject(act, it) { deleting = null } }
+}
+
+/** Une mise à jour existe. Une simple recherche ou un échec sans version connue ne s'affiche pas sur l'accueil. */
+val UPDATE_SHOWN = setOf(Update.Phase.FOUND, Update.Phase.LOADING, Update.Phase.READY)
+
+@Composable
+fun UpdateCard(act: MainActivity, u: Update.State) = Card(Modifier.fillMaxWidth()) {
+    Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(stringResource(R.string.update_title, u.name), fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+        // la liste des nouveautés n'est écrite qu'en français
+        if (stringResource(R.string.lang) == "fr") u.news.forEach { Info("• $it") }
+        when (u.phase) {
+            Update.Phase.LOADING -> { Info(stringResource(R.string.update_loading)); LinearProgressIndicator(Modifier.fillMaxWidth()) }
+            Update.Phase.READY -> BigButton(stringResource(R.string.update_install), Icons.Filled.SystemUpdate) { Update.install(act) }
+            else -> BigButton(stringResource(R.string.update_download, "%.1f".format(u.size / 1e6)), Icons.Filled.Download) { Update.check(act, true) }
+        }
+    }
 }
 
 @Composable
