@@ -1,0 +1,21 @@
+services:
+  cm-recorder:
+    build: .
+    restart: unless-stopped
+    user: "${CM_UID:-1000}:${CM_GID:-1000}"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    environment:
+      CM_JETON: "${CM_JETON:?renseigner CM_JETON dans .env}"
+      CM_TAILLE_MAX_MO: "${CM_TAILLE_MAX_MO:-50}"
+    volumes:
+      - "${CM_PDF:-./pdf}:/data"
+    ports:
+      - "${CM_ADRESSE:-127.0.0.1}:${CM_PORT:-8790}:8790"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8790/api/health', timeout=3)"]
+      interval: 60s
+      timeout: 5s

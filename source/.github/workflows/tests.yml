@@ -1,0 +1,64 @@
+name: Tests
+
+on:
+  push:
+    branches: [main, partageable]
+    paths: ["android/**", "stockage/**", "ci/**", ".github/workflows/tests.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  serveur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q -r stockage/requirements.txt pytest httpx && cd stockage && python -m pytest -q
+
+  emulateur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [29, 35, 36]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Serveur de stockage
+        run: |
+          pip install -q -r stockage/requirements.txt && mkdir -p /tmp/pdf && cd stockage
+          CM_DOSSIER=/tmp/pdf CM_JETON=jeton-de-test-0123456789 nohup python -m uvicorn cmstockage.main:app --port 8790 > /tmp/serveur.log 2>&1 &
+      - name: Place disque
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL && df -h /
+      - name: Accélération matérielle
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Compilation
+        env: { CM_TEST: "1" }
+        run: gradle -p android assembleRelease assembleAndroidTest --no-daemon --stacktrace
+      - name: Ancienne version, signée avec la clé de test
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release download v2 -p '*.apk' -O v1.apk
+          $ANDROID_HOME/build-tools/35.0.0/apksigner sign --ks "$(find ~ -name debug.keystore 2>/dev/null | head -1)" --ks-pass pass:android v1.apk
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          disk-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: ./ci/emulateur.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "resultats-${{ matrix.api }}", path: resultats, retention-days: 7 }

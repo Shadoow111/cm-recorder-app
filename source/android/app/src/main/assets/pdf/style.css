@@ -1,0 +1,90 @@
+@font-face{font-family:Libertinus;font-weight:400;font-style:normal;src:url(fonts/libertinus-serif-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Libertinus;font-weight:400;font-style:italic;src:url(fonts/libertinus-serif-latin-ext-400-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Libertinus;font-weight:700;font-style:normal;src:url(fonts/libertinus-serif-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Libertinus;font-weight:700;font-style:italic;src:url(fonts/libertinus-serif-latin-ext-700-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Libertinus;font-weight:400;font-style:normal;src:url(fonts/libertinus-serif-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Libertinus;font-weight:400;font-style:italic;src:url(fonts/libertinus-serif-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Libertinus;font-weight:700;font-style:normal;src:url(fonts/libertinus-serif-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Libertinus;font-weight:700;font-style:italic;src:url(fonts/libertinus-serif-latin-700-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:JBMono;font-weight:400;font-style:normal;src:url(fonts/jetbrains-mono-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:JBMono;font-weight:700;font-style:normal;src:url(fonts/jetbrains-mono-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:JBMono;font-weight:400;font-style:normal;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:JBMono;font-weight:700;font-style:normal;src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* --a : couleur de la matière, --l : filets, --t : fonds. Marges de page posées par rendu.js. */
+@page { @bottom-center { content: counter(page); font: 9pt Libertinus, serif; color: #555; } }
+html, body { margin: 0; padding: 0; background: #fff; color: #111; }
+body { font: 11pt/1.42 Libertinus, KaTeX_Main, KaTeX_AMS, serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+#doc { overflow-wrap: break-word; }
+.titre { text-align: center; margin: 0 0 1.6em; }
+.titre h1 { font-size: 20pt; line-height: 1.2; color: var(--a); margin: 0 0 .3em; }
+.titre p { margin: 0; text-align: center; font-size: 12pt; }
+.plan { margin: 0 0 1.8em; border-top: 1px solid var(--l); border-bottom: 1px solid var(--l); padding: .5em 0 .8em; }
+.plan h2 { font-size: 13pt; color: var(--a); margin: .3em 0 .4em; }
+.plan a { display: block; color: inherit; text-decoration: none; margin: .15em 0; }
+.plan .n1 { font-weight: 700; } .plan .n2 { padding-inline-start: 1.8em; }
+.num { margin-inline-end: .6em; }
+section.corps h1, section.corps h2, section.corps h3, section.corps h4 { color: var(--a); line-height: 1.25; break-after: avoid; margin: 1.3em 0 .5em; }
+section.corps h1 { font-size: 16pt; } section.corps h2 { font-size: 13.5pt; } section.corps h3 { font-size: 12pt; } section.corps h4 { font-size: 11pt; }
+p { margin: .5em 0; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+ul, ol { margin: .5em 0; padding-inline-start: 1.6em; } li { margin: .2em 0; }
+code { font: 400 .84em/1.45 JBMono, monospace; font-variant-ligatures: none; background: #f4f4f4; padding: 0 .2em; border-radius: 3px; }
+pre { background: #f4f4f4; border-radius: 4px; padding: 8pt; margin: .7em 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 10.5pt; }
+pre code { background: none; padding: 0; white-space: pre-wrap; }
+table { border-collapse: collapse; margin: .8em auto; max-width: 100%; font-size: 10pt; }
+th, td { border: 1px solid var(--l); padding: 4pt 7pt; vertical-align: top; overflow-wrap: anywhere; }
+th { background: var(--t); } thead { display: table-header-group; } tr { break-inside: avoid; }
+blockquote { margin: .7em 0; padding-inline-start: 1em; border-inline-start: 3px solid var(--l); }
+.retenir, .note { border-radius: 4px; padding: 6pt 12pt; margin: 1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.retenir { background: var(--t); border-inline-start: 3pt solid var(--a); }
+.note { background: #fff6e5; border-inline-start: 3pt solid #c98a00; }
+.formule { margin: .8em 0; text-align: center; break-inside: avoid; }
+.formule .katex-display { margin: 0; }
+.katex { font-size: 1.1em; }
+hr { border: 0; border-top: 1px solid var(--l); margin: 1.2em 0; }
+code, pre, .katex { direction: ltr; unicode-bidi: isolate; }
+pre { text-align: left; }
+/* écritures sans espaces ou à lettres liées : pas de justification étirée */
+:lang(zh) .corps p, :lang(ja) .corps p { text-align: start; }
+
+/* Moderne : sans empattement, titre à gauche, filets de couleur */
+.s-moderne { font: 10.5pt/1.5 sans-serif, KaTeX_Main, KaTeX_AMS; }
+.s-moderne .titre { text-align: start; border-inline-start: 6pt solid var(--a); padding: 2pt 14pt; }
+.s-moderne .titre h1 { font-size: 23pt; } .s-moderne .titre p { text-align: start; color: #666; font-size: 10.5pt; }
+.s-moderne .plan { border: 0; background: var(--t); border-radius: 8pt; padding: 8pt 14pt 10pt; }
+.s-moderne section.corps h1 { border-bottom: 2pt solid var(--a); padding-bottom: 3pt; font-size: 17pt; }
+.s-moderne p { text-align: start; } .s-moderne .retenir, .s-moderne .note { border-inline-start: 0; border-radius: 8pt; }
+.s-moderne .retenir { border: 1.2pt solid var(--a); }
+.s-moderne table { width: 100%; } .s-moderne th, .s-moderne td { border-width: 0 0 1px; } .s-moderne th { color: var(--a); }
+
+/* Fiche : bandeaux pleins, blocs bien séparés, pour réviser */
+.s-fiche { font: 10.5pt/1.45 sans-serif, KaTeX_Main, KaTeX_AMS; }
+.s-fiche .titre { background: var(--a); border-radius: 8pt; padding: 14pt 16pt; } .s-fiche .titre h1, .s-fiche .titre p { color: #fff; text-align: center; }
+.s-fiche .plan { border: 1.2pt dashed var(--l); border-radius: 8pt; padding: 6pt 14pt 10pt; }
+.s-fiche section.corps h1 { background: var(--a); color: #fff; border-radius: 5pt; padding: 4pt 10pt; font-size: 14pt; }
+.s-fiche section.corps h2 { background: var(--t); border-inline-start: 4pt solid var(--a); padding: 3pt 9pt; font-size: 12.5pt; }
+.s-fiche p { text-align: start; } .s-fiche section.corps strong { color: var(--a); }
+.s-fiche .retenir { border: 1.6pt solid var(--a); border-radius: 8pt; }
+
+/* Compact : le moins de pages possible */
+.s-compact { font-size: 9pt; line-height: 1.28; }
+.s-compact .titre { margin-bottom: .7em; border-bottom: 1px solid var(--a); padding-bottom: .4em; } .s-compact .titre h1 { font-size: 14pt; } .s-compact .titre p { font-size: 9pt; }
+.s-compact .plan { margin-bottom: .8em; padding: 0; border: 0; columns: 2; } .s-compact .plan h2 { display: none; }
+.s-compact section.corps h1, .s-compact section.corps h2, .s-compact section.corps h3, .s-compact section.corps h4 { margin: .7em 0 .25em; }
+.s-compact section.corps h1 { font-size: 12pt; } .s-compact section.corps h2 { font-size: 10.5pt; } .s-compact section.corps h3, .s-compact section.corps h4 { font-size: 9.5pt; }
+.s-compact p, .s-compact ul, .s-compact ol { margin: .25em 0; } .s-compact li { margin: .05em 0; }
+.s-compact pre { font-size: 8.5pt; padding: 5pt; margin: .4em 0; } .s-compact table { font-size: 8.5pt; margin: .4em auto; } .s-compact th, .s-compact td { padding: 2pt 5pt; }
+.s-compact .retenir, .s-compact .note { padding: 3pt 8pt; margin: .5em 0; } .s-compact .formule { margin: .35em 0; }
+
+/* Lecture facile : grands caractères, lignes espacées, aucun mot coupé */
+.s-lecture { font: 13.5pt/1.75 sans-serif, KaTeX_Main, KaTeX_AMS; letter-spacing: .02em; word-spacing: .08em; }
+:lang(ar).s-lecture, :lang(ar) .s-lecture { letter-spacing: 0; }
+.s-lecture .titre { text-align: start; } .s-lecture .titre p { text-align: start; } .s-lecture .titre h1 { font-size: 24pt; text-align: start; }
+.s-lecture p { text-align: start; hyphens: none; margin: .8em 0; } .s-lecture li { margin: .45em 0; }
+.s-lecture section.corps h1 { font-size: 20pt; } .s-lecture section.corps h2 { font-size: 16.5pt; } .s-lecture section.corps h3, .s-lecture section.corps h4 { font-size: 14.5pt; }
+.s-lecture pre { font-size: 12.5pt; } .s-lecture table { font-size: 12pt; } .s-lecture .katex { letter-spacing: 0; word-spacing: 0; }
+
+/* Sobre : noir et blanc, sans aplat, pour l'impression */
+.s-sobre .titre h1 { font-weight: 400; font-size: 21pt; } .s-sobre .titre { border-bottom: 1.2pt solid #000; padding-bottom: .8em; }
+.s-sobre .plan { border: 0; } .s-sobre code, .s-sobre pre, .s-sobre th { background: none; } .s-sobre pre { border: 1px solid #777; }
+.s-sobre .retenir, .s-sobre .note { background: none; border: 1px solid #000; border-radius: 0; } .s-sobre .note { border-style: dashed; }

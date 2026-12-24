@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HTTP simple permis pour un serveur personnel (réseau local, Tailscale) : l'appli avertit dans les autres cas.
+     Les services en ligne sont toujours joints en HTTPS. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">googleapis.com</domain>
+        <domain includeSubdomains="true">notion.com</domain>
+        <domain includeSubdomains="true">discord.com</domain>
+    </domain-config>
+</network-security-config>

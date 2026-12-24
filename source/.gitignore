@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+var/
+server/tests/out/
+server/tests/voices/
+*.apk
+*.jks
+*.keystore
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+stockage/.env
+stockage/pdf/
+*.idsig
+.publication/
